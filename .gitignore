@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+downloads/
+si_downloads/
+_prof/
+*.log
+recipes.json
+manifest.jsonl
+report.csv
